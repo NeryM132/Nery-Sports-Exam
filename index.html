@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nery'Sports - Ropa Deportiva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Encabezado -->
+  <header>
+    <h1 class="logo">Nery'Sports</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#Stock">stock</a></li>
+        <li><a href="#Celular">Celular</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sección de inicio -->
+  <section id="inicio" class="hero">
+    <h2>Tu mejor versión empieza con Nery'Sports</h2>
+    <p>Encuentra ropa deportiva moderna, cómoda y de alto rendimiento.</p>
+    <button onclick="mostrarMensaje()">Ver más</button>
+  </section>
+
+  <!-- Sección de productos -->
+  <section id="productos" class="productos">
+    <h2>Nuestro stock</h2>
+    <div class="grid">
+      <div class="producto">
+        <img src="https://i.imgur.com/aM0fKzq.jpg" alt="Playera deportiva">
+        <h3>Playera</h3>
+        <p>$350 MXN</p>
+        <button onclick="agregarCarrito('Playera Deportiva')">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://i.imgur.com/YT5DfsU.jpg" alt="Pantalones deportivos">
+        <h3>Pantalones</h3>
+        <p>$480 MXN</p>
+        <button onclick="agregarCarrito('Pantalones Deportivos')">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://i.imgur.com/sxO7R9u.jpg" alt="Sudadera deportiva">
+        <h3>Sudadera</h3>
+        <p>$550 MXN</p>
+        <button onclick="agregarCarrito('Sudadera Deportiva')">Agregar al carrito</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de contacto -->
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <p>¿Tienes dudas o quieres realizar un pedido especial? Escríbenos.</p>
+    <form onsubmit="enviarFormulario(event)">
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea placeholder="Tu mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Pie de página -->
+  <footer>
+    <p><strong>Nombre:</strong> Nery Martinez G</p>
+    <p><strong>Dirección:</strong> Avenida los Pinos Casa de Piedra, Guaymas Sonora, México</p>
+    <p><strong>Instagram:</strong> <a href="https://instagram.com/Nery.MG" target="_blank">@Nery.MG</a></p>
+    <p><strong>Teléfono:</strong> 622 1628797</p>
+    <p><strong>Correo:</strong> <a href="mailto:Nery.martinez.g@nbs.edu.mx">Nery.martinez.g@nbs.edu.mx</a></p>
+    <p><string>Se modifico el nombre de los productos y los titulos</string></p>
+    <p class="copy">© 2025 Nery'Sports - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
